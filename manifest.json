@@ -1,0 +1,71 @@
+{
+    "version": "1.0.0",
+    "files": [
+        {
+            "file": "NotoSerifTC-Light.ttf",
+            "sha256": "9e1e2e3e350b84c419afcfb3788905709f17acd8bafd748f8d86a1dc45e790fd",
+            "bytes": 9955176,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "NotoSerifTC-Regular.ttf",
+            "sha256": "b0acf9799d5dc656cdeff077d36b2ee9032b762e05b3f8a7b76c81dee4eec08c",
+            "bytes": 9956844,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "NotoSerifTC-Medium.ttf",
+            "sha256": "69ecf6fae9067616a497f71f54bc4b1f3f932fa2de1fff7ffaaa5539ac01384b",
+            "bytes": 9958380,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "NotoSerifTC-SemiBold.ttf",
+            "sha256": "fccc3645bdc6832271d793d38a4e4af697901b9cf5905e8a529ce0af6364dc18",
+            "bytes": 9959064,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "NotoSansTC-Light.ttf",
+            "sha256": "303c6e3cced24d2b4bc887122c51fda92b65a89cc2c103742baddf8b646a3505",
+            "bytes": 7111368,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "NotoSansTC-Regular.ttf",
+            "sha256": "add35d53f70727657b4509531677c4e3712b67df3d54661efdee5d3a0c16d954",
+            "bytes": 7109460,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "NotoSansTC-Medium.ttf",
+            "sha256": "cb08ecfb12a590f0d9288a7eeb568a40b31b914b62f4719bfb2cc5f7614955c9",
+            "bytes": 7105548,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "NotoSansTC-SemiBold.ttf",
+            "sha256": "d9c057a815450fe54fd8c50b3bcf6b6314d7082145199a8c736ed414cad3db51",
+            "bytes": 7102908,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "Iansui-Regular.ttf",
+            "sha256": "7f1aa62e9dcbf40d0ce41a5d3f1e5ea602e66c295778ac6fefb6b84d8ed08bd5",
+            "bytes": 9447424,
+            "license": "OFL-1.1"
+        },
+        {
+            "file": "ipag.ttf",
+            "sha256": "503af4a8b84d1079b8e2e358dc7f7a7fb8cb7a1f212f35eaef6782dbfc75a55e",
+            "bytes": 6235344,
+            "license": "IPA"
+        },
+        {
+            "file": "ipagp.ttf",
+            "sha256": "a63f6153841e56ec9df1b31a54d98d3f41d8aaa1c3d8df30a33502296f5b8068",
+            "bytes": 6235712,
+            "license": "IPA"
+        }
+    ]
+}
